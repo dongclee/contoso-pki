@@ -2,11 +2,11 @@
 
 **v2.3.55 | Windows AD CS | 고객 교육 및 실습 자동화**
 
-[English README](README.md)
-
 Microsoft **Active Directory Certificate Services(AD CS)** 기반 **Two-Tier PKI**를 단계적으로 구축, 시연, 검증, 정리하는 PowerShell 교육용 Launcher입니다. 인증서 발급 및 신뢰 체인부터 **CDP, AIA, CRL, OCSP**, 인증서 해지와 장애 상황까지 실습할 수 있도록 구성했습니다.
 
 > **교육 전용:** 본 데모는 도메인 컨트롤러에 **온라인 Enterprise Root CA**를 설치합니다. 운영 환경 권장 아키텍처가 아닙니다.
+
+<img width="1536" height="1024" alt="Contoso_Two-Tier_PKI_Integrated_Launcher" src="https://github.com/user-attachments/assets/90e76a75-3fa4-41bc-a39b-daa6963d2a48" />
 
 ## 최소 구성 및 사전 준비
 
