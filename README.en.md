@@ -2,11 +2,11 @@
 
 **Version 2.3.55 | Windows AD CS | Education & Lab Automation**
 
-[한국어 안내](README.ko.md)
-
 A phase-driven PowerShell training launcher for building, demonstrating, verifying, and cleaning up a **two-tier Microsoft Active Directory Certificate Services (AD CS)** public key infrastructure (PKI). Learn how certificate issuance, trust chains, certificate revocation lists (CRLs), Authority Information Access (AIA), Certificate Revocation List Distribution Points (CDPs), and Online Certificate Status Protocol (OCSP) work together.
 
 > **Lab only.** This architecture intentionally runs an online Enterprise Root CA on a domain controller. It is **not** a production PKI reference design.
+
+<img width="1536" height="1024" alt="Contoso_Two-Tier_PKI_Integrated_Launcher" src="https://github.com/user-attachments/assets/8b5219c8-6a80-47f5-bafa-0a9a175953cc" />
 
 ## Architecture and prerequisites
 
